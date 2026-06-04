@@ -25,3 +25,14 @@ Open `http://127.0.0.1:3000` in your browser.
 ```bash
 npm run build
 ```
+
+## Vercel Deployment
+
+Recommended Vercel settings:
+
+- Framework Preset: Next.js
+- Install Command: `npm install`
+- Build Command: `npm run build`
+- Output Directory: Leave empty
+
+No environment variables are required for the current site.
